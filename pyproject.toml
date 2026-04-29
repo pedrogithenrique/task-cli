@@ -1,0 +1,8 @@
+[project]
+name = "task-cli"
+version = "0.1.0"
+description = "A simple CLI task tracker"
+requires-python = ">=3.11"
+
+[project.scripts]
+task-cli = "task_cli:main"
